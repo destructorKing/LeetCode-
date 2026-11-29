@@ -939,6 +939,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/destructorKing/LeetCode-/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/destructorKing/LeetCode-/tree/master/2076-process-restricted-friend-requests) |
 ## Ordered Set
 |  |
 | ------- |
@@ -967,4 +968,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/destructorKing/LeetCode-/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
