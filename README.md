@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0334-increasing-triplet-subsequence](https://github.com/destructorKing/LeetCode-/tree/master/0334-increasing-triplet-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/destructorKing/LeetCode-/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/destructorKing/LeetCode-/tree/master/0349-intersection-of-two-arrays) |
+| [0435-non-overlapping-intervals](https://github.com/destructorKing/LeetCode-/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/destructorKing/LeetCode-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/destructorKing/LeetCode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/destructorKing/LeetCode-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0338-counting-bits](https://github.com/destructorKing/LeetCode-/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/destructorKing/LeetCode-/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/destructorKing/LeetCode-/tree/master/0397-integer-replacement) |
+| [0435-non-overlapping-intervals](https://github.com/destructorKing/LeetCode-/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/destructorKing/LeetCode-/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/destructorKing/LeetCode-/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/destructorKing/LeetCode-/tree/master/0877-stone-game) |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0055-jump-game](https://github.com/destructorKing/LeetCode-/tree/master/0055-jump-game) |
 | [0334-increasing-triplet-subsequence](https://github.com/destructorKing/LeetCode-/tree/master/0334-increasing-triplet-subsequence) |
 | [0397-integer-replacement](https://github.com/destructorKing/LeetCode-/tree/master/0397-integer-replacement) |
+| [0435-non-overlapping-intervals](https://github.com/destructorKing/LeetCode-/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/destructorKing/LeetCode-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0605-can-place-flowers](https://github.com/destructorKing/LeetCode-/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/destructorKing/LeetCode-/tree/master/0649-dota2-senate) |
@@ -387,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0347-top-k-frequent-elements](https://github.com/destructorKing/LeetCode-/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/destructorKing/LeetCode-/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/destructorKing/LeetCode-/tree/master/0389-find-the-difference) |
+| [0435-non-overlapping-intervals](https://github.com/destructorKing/LeetCode-/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/destructorKing/LeetCode-/tree/master/0451-sort-characters-by-frequency) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/destructorKing/LeetCode-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/destructorKing/LeetCode-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
