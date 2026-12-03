@@ -462,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0872-leaf-similar-trees](https://github.com/destructorKing/LeetCode-/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/destructorKing/LeetCode-/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/destructorKing/LeetCode-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/destructorKing/LeetCode-/tree/master/1267-count-servers-that-communicate) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -479,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0365-water-and-jug-problem](https://github.com/destructorKing/LeetCode-/tree/master/0365-water-and-jug-problem) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/destructorKing/LeetCode-/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/destructorKing/LeetCode-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/destructorKing/LeetCode-/tree/master/1267-count-servers-that-communicate) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
@@ -1003,6 +1005,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/destructorKing/LeetCode-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/destructorKing/LeetCode-/tree/master/2076-process-restricted-friend-requests) |
 ## Trie
 |  |
@@ -1020,4 +1023,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/destructorKing/LeetCode-/tree/master/1201-ugly-number-iii) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/destructorKing/LeetCode-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/destructorKing/LeetCode-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
