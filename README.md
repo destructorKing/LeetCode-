@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0746-min-cost-climbing-stairs](https://github.com/destructorKing/LeetCode-/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/destructorKing/LeetCode-/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/destructorKing/LeetCode-/tree/master/1137-n-th-tribonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/destructorKing/LeetCode-/tree/master/1143-longest-common-subsequence) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/destructorKing/LeetCode-/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/destructorKing/LeetCode-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1021-remove-outermost-parentheses](https://github.com/destructorKing/LeetCode-/tree/master/1021-remove-outermost-parentheses) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/destructorKing/LeetCode-/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1108-defanging-an-ip-address](https://github.com/destructorKing/LeetCode-/tree/master/1108-defanging-an-ip-address) |
+| [1143-longest-common-subsequence](https://github.com/destructorKing/LeetCode-/tree/master/1143-longest-common-subsequence) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/destructorKing/LeetCode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/destructorKing/LeetCode-/tree/master/1202-smallest-string-with-swaps) |
 | [1268-search-suggestions-system](https://github.com/destructorKing/LeetCode-/tree/master/1268-search-suggestions-system) |
@@ -1084,4 +1086,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/destructorKing/LeetCode-/tree/master/2097-valid-arrangement-of-pairs) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/destructorKing/LeetCode-/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
