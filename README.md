@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0334-increasing-triplet-subsequence](https://github.com/destructorKing/LeetCode-/tree/master/0334-increasing-triplet-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/destructorKing/LeetCode-/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/destructorKing/LeetCode-/tree/master/0349-intersection-of-two-arrays) |
+| [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
 | [0435-non-overlapping-intervals](https://github.com/destructorKing/LeetCode-/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/destructorKing/LeetCode-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/destructorKing/LeetCode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0389-find-the-difference](https://github.com/destructorKing/LeetCode-/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/destructorKing/LeetCode-/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/destructorKing/LeetCode-/tree/master/0394-decode-string) |
+| [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/destructorKing/LeetCode-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/destructorKing/LeetCode-/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/destructorKing/LeetCode-/tree/master/0443-string-compression) |
@@ -484,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0199-binary-tree-right-side-view](https://github.com/destructorKing/LeetCode-/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0365-water-and-jug-problem](https://github.com/destructorKing/LeetCode-/tree/master/0365-water-and-jug-problem) |
+| [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/destructorKing/LeetCode-/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/destructorKing/LeetCode-/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/destructorKing/LeetCode-/tree/master/0841-keys-and-rooms) |
@@ -508,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0112-path-sum](https://github.com/destructorKing/LeetCode-/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/destructorKing/LeetCode-/tree/master/0199-binary-tree-right-side-view) |
 | [0365-water-and-jug-problem](https://github.com/destructorKing/LeetCode-/tree/master/0365-water-and-jug-problem) |
+| [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/destructorKing/LeetCode-/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/destructorKing/LeetCode-/tree/master/0841-keys-and-rooms) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -1011,6 +1015,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Union-Find
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/destructorKing/LeetCode-/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/destructorKing/LeetCode-/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/destructorKing/LeetCode-/tree/master/1267-count-servers-that-communicate) |
@@ -1046,6 +1051,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Graph Theory
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/destructorKing/LeetCode-/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/destructorKing/LeetCode-/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/destructorKing/LeetCode-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -1094,4 +1100,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/destructorKing/LeetCode-/tree/master/1143-longest-common-subsequence) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
