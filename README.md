@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2255-count-prefixes-of-a-given-string](https://github.com/destructorKing/LeetCode-/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/destructorKing/LeetCode-/tree/master/2256-minimum-average-difference) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/destructorKing/LeetCode-/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2301-match-substring-after-replacement](https://github.com/destructorKing/LeetCode-/tree/master/2301-match-substring-after-replacement) |
 | [2352-equal-row-and-column-pairs](https://github.com/destructorKing/LeetCode-/tree/master/2352-equal-row-and-column-pairs) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/destructorKing/LeetCode-/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2404-most-frequent-even-element](https://github.com/destructorKing/LeetCode-/tree/master/2404-most-frequent-even-element) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2243-calculate-digit-sum-of-a-string](https://github.com/destructorKing/LeetCode-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/destructorKing/LeetCode-/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/destructorKing/LeetCode-/tree/master/2278-percentage-of-letter-in-string) |
+| [2301-match-substring-after-replacement](https://github.com/destructorKing/LeetCode-/tree/master/2301-match-substring-after-replacement) |
 | [2315-count-asterisks](https://github.com/destructorKing/LeetCode-/tree/master/2315-count-asterisks) |
 | [2325-decode-the-message](https://github.com/destructorKing/LeetCode-/tree/master/2325-decode-the-message) |
 | [2390-removing-stars-from-a-string](https://github.com/destructorKing/LeetCode-/tree/master/2390-removing-stars-from-a-string) |
@@ -595,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2085-count-common-words-with-one-occurrence](https://github.com/destructorKing/LeetCode-/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2103-rings-and-rods](https://github.com/destructorKing/LeetCode-/tree/master/2103-rings-and-rods) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/destructorKing/LeetCode-/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2301-match-substring-after-replacement](https://github.com/destructorKing/LeetCode-/tree/master/2301-match-substring-after-replacement) |
 | [2325-decode-the-message](https://github.com/destructorKing/LeetCode-/tree/master/2325-decode-the-message) |
 | [2352-equal-row-and-column-pairs](https://github.com/destructorKing/LeetCode-/tree/master/2352-equal-row-and-column-pairs) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/destructorKing/LeetCode-/tree/master/2395-find-subarrays-with-equal-sum) |
@@ -772,6 +775,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/destructorKing/LeetCode-/tree/master/0459-repeated-substring-pattern) |
 | [0796-rotate-string](https://github.com/destructorKing/LeetCode-/tree/master/0796-rotate-string) |
+| [2301-match-substring-after-replacement](https://github.com/destructorKing/LeetCode-/tree/master/2301-match-substring-after-replacement) |
 ## Game Theory
 |  |
 | ------- |
