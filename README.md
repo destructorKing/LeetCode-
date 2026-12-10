@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0055-jump-game](https://github.com/destructorKing/LeetCode-/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/destructorKing/LeetCode-/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/destructorKing/LeetCode-/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/destructorKing/LeetCode-/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/destructorKing/LeetCode-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/destructorKing/LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/destructorKing/LeetCode-/tree/master/0198-house-robber) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0022-generate-parentheses](https://github.com/destructorKing/LeetCode-/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/destructorKing/LeetCode-/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/destructorKing/LeetCode-/tree/master/0058-length-of-last-word) |
+| [0072-edit-distance](https://github.com/destructorKing/LeetCode-/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/destructorKing/LeetCode-/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/destructorKing/LeetCode-/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/destructorKing/LeetCode-/tree/master/0168-excel-sheet-column-title) |
