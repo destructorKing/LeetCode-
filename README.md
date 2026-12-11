@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0875-koko-eating-bananas](https://github.com/destructorKing/LeetCode-/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/destructorKing/LeetCode-/tree/master/0877-stone-game) |
 | [0896-monotonic-array](https://github.com/destructorKing/LeetCode-/tree/master/0896-monotonic-array) |
+| [0994-rotting-oranges](https://github.com/destructorKing/LeetCode-/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/destructorKing/LeetCode-/tree/master/1004-max-consecutive-ones-iii) |
 | [1051-height-checker](https://github.com/destructorKing/LeetCode-/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/destructorKing/LeetCode-/tree/master/1122-relative-sort-array) |
@@ -526,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/destructorKing/LeetCode-/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/destructorKing/LeetCode-/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/destructorKing/LeetCode-/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/destructorKing/LeetCode-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/destructorKing/LeetCode-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -874,6 +876,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Matrix
 |  |
 | ------- |
+| [0994-rotting-oranges](https://github.com/destructorKing/LeetCode-/tree/master/0994-rotting-oranges) |
 | [1267-count-servers-that-communicate](https://github.com/destructorKing/LeetCode-/tree/master/1267-count-servers-that-communicate) |
 | [1672-richest-customer-wealth](https://github.com/destructorKing/LeetCode-/tree/master/1672-richest-customer-wealth) |
 | [2352-equal-row-and-column-pairs](https://github.com/destructorKing/LeetCode-/tree/master/2352-equal-row-and-column-pairs) |
