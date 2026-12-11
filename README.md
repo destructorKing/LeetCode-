@@ -286,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3561-resulting-string-after-adjacent-removals](https://github.com/destructorKing/LeetCode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/destructorKing/LeetCode-/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/destructorKing/LeetCode-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/destructorKing/LeetCode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2462-total-cost-to-hire-k-workers](https://github.com/destructorKing/LeetCode-/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/destructorKing/LeetCode-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/destructorKing/LeetCode-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/destructorKing/LeetCode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
