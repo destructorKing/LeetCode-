@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0066-plus-one](https://github.com/destructorKing/LeetCode-/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/destructorKing/LeetCode-/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/destructorKing/LeetCode-/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/destructorKing/LeetCode-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/destructorKing/LeetCode-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/destructorKing/LeetCode-/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/destructorKing/LeetCode-/tree/master/0152-maximum-product-subarray) |
@@ -485,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0101-symmetric-tree](https://github.com/destructorKing/LeetCode-/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/destructorKing/LeetCode-/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/destructorKing/LeetCode-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/destructorKing/LeetCode-/tree/master/0112-path-sum) |
@@ -561,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0101-symmetric-tree](https://github.com/destructorKing/LeetCode-/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/destructorKing/LeetCode-/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/destructorKing/LeetCode-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/destructorKing/LeetCode-/tree/master/0112-path-sum) |
@@ -699,6 +702,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/destructorKing/LeetCode-/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/destructorKing/LeetCode-/tree/master/0053-maximum-subarray) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/destructorKing/LeetCode-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/destructorKing/LeetCode-/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/destructorKing/LeetCode-/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/destructorKing/LeetCode-/tree/master/0191-number-of-1-bits) |
@@ -950,6 +954,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Binary Search Tree
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/destructorKing/LeetCode-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/destructorKing/LeetCode-/tree/master/0700-search-in-a-binary-search-tree) |
 ## Hash Function
 |  |
