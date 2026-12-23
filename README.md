@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/destructorKing/LeetCode-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/destructorKing/LeetCode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/destructorKing/LeetCode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/destructorKing/LeetCode-/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/destructorKing/LeetCode-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/destructorKing/LeetCode-/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/destructorKing/LeetCode-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2129-capitalize-the-title](https://github.com/destructorKing/LeetCode-/tree/master/2129-capitalize-the-title) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/destructorKing/LeetCode-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/destructorKing/LeetCode-/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2262-total-appeal-of-a-string](https://github.com/destructorKing/LeetCode-/tree/master/2262-total-appeal-of-a-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/destructorKing/LeetCode-/tree/master/2278-percentage-of-letter-in-string) |
 | [2301-match-substring-after-replacement](https://github.com/destructorKing/LeetCode-/tree/master/2301-match-substring-after-replacement) |
 | [2315-count-asterisks](https://github.com/destructorKing/LeetCode-/tree/master/2315-count-asterisks) |
@@ -645,6 +647,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2085-count-common-words-with-one-occurrence](https://github.com/destructorKing/LeetCode-/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2103-rings-and-rods](https://github.com/destructorKing/LeetCode-/tree/master/2103-rings-and-rods) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/destructorKing/LeetCode-/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2262-total-appeal-of-a-string](https://github.com/destructorKing/LeetCode-/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/destructorKing/LeetCode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/destructorKing/LeetCode-/tree/master/2301-match-substring-after-replacement) |
 | [2325-decode-the-message](https://github.com/destructorKing/LeetCode-/tree/master/2325-decode-the-message) |
