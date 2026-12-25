@@ -340,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0509-fibonacci-number](https://github.com/destructorKing/LeetCode-/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/destructorKing/LeetCode-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/destructorKing/LeetCode-/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/destructorKing/LeetCode-/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/destructorKing/LeetCode-/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/destructorKing/LeetCode-/tree/master/0877-stone-game) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/destructorKing/LeetCode-/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -530,6 +531,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/destructorKing/LeetCode-/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/destructorKing/LeetCode-/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/destructorKing/LeetCode-/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/destructorKing/LeetCode-/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/destructorKing/LeetCode-/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -555,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0365-water-and-jug-problem](https://github.com/destructorKing/LeetCode-/tree/master/0365-water-and-jug-problem) |
 | [0399-evaluate-division](https://github.com/destructorKing/LeetCode-/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/destructorKing/LeetCode-/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/destructorKing/LeetCode-/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/destructorKing/LeetCode-/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/destructorKing/LeetCode-/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/destructorKing/LeetCode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -604,6 +607,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0389-find-the-difference](https://github.com/destructorKing/LeetCode-/tree/master/0389-find-the-difference) |
 | [0397-integer-replacement](https://github.com/destructorKing/LeetCode-/tree/master/0397-integer-replacement) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/destructorKing/LeetCode-/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0672-bulb-switcher-ii](https://github.com/destructorKing/LeetCode-/tree/master/0672-bulb-switcher-ii) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/destructorKing/LeetCode-/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/destructorKing/LeetCode-/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/destructorKing/LeetCode-/tree/master/1486-xor-operation-in-an-array) |
